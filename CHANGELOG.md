@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-08-08
+
+### Changed
+
+- Use the official gradient Screpy favicon for the node icon in light and dark themes
+
 ## [0.1.1] - 2026-08-08
 
 ### Fixed
@@ -25,6 +31,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - AI Agent tool support
 - n8n CLI build, lint, CI, and provenance publishing workflows
 
-[Unreleased]: https://github.com/screpylabs/n8n-nodes-screpy/compare/0.1.1...HEAD
+[Unreleased]: https://github.com/screpylabs/n8n-nodes-screpy/compare/0.1.2...HEAD
+[0.1.2]: https://github.com/screpylabs/n8n-nodes-screpy/compare/0.1.1...0.1.2
 [0.1.1]: https://github.com/screpylabs/n8n-nodes-screpy/compare/0.1.0...0.1.1
 [0.1.0]: https://github.com/screpylabs/n8n-nodes-screpy/releases/tag/0.1.0
