@@ -1,10 +1,11 @@
-<svg width="411" height="684" viewBox="0 0 411 684" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_5084_142)">
-<path d="M403.865 283.881C368.092 323.71 262.872 473.474 231.278 679.596L166.384 679.597C166.261 601.991 179.067 414.2 231.276 283.881L403.865 283.881ZM238.477 5.41078C238.6 83.0167 225.793 270.808 173.584 401.126L6.86592 401.126C42.6382 361.297 141.994 211.536 173.589 5.41379L238.477 5.41078Z" fill="white"/>
-</g>
-<defs>
-<clipPath id="clip0_5084_142">
-<rect width="411" height="684" fill="white"/>
-</clipPath>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="684" viewBox="0 0 680 684" fill="none">
+	<rect width="680" height="684" rx="24" fill="url(#screpy-gradient)" />
+	<path d="M485.498 298.955C459.302 328.122 382.247 437.798 359.11 588.744L311.587 588.743C311.497 531.911 320.876 394.39 359.109 298.956L485.498 298.955ZM364.381 95.0281C364.471 151.86 355.093 289.383 316.86 384.816L194.77 384.815C220.966 355.648 293.726 245.976 316.863 95.0303L364.381 95.0281Z" fill="black" fill-opacity="0.8" />
+	<defs>
+		<linearGradient id="screpy-gradient" x1="-50.5" y1="0" x2="680" y2="702.5" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#FEF0C0" />
+			<stop offset="0.5" stop-color="#F2ABC8" />
+			<stop offset="1" stop-color="#B369F9" />
+		</linearGradient>
+	</defs>
 </svg>
