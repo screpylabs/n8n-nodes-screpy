@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-screpy",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Official n8n community node for the Screpy REST API.",
 	"license": "MIT",
 	"homepage": "https://screpy.com",
@@ -19,7 +19,11 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/screpylabs/n8n-nodes-screpy.git"
+		"url": "git+https://github.com/screpylabs/n8n-nodes-screpy.git"
+	},
+	"publishConfig": {
+		"access": "public",
+		"provenance": true
 	},
 	"bugs": {
 		"url": "https://github.com/screpylabs/n8n-nodes-screpy/issues"
